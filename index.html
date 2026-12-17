@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0A1F5C">
+  <title>JET Art &amp; English | JAMB Study App</title>
+  <meta name="description" content="JET Art & English JAMB study app: countdown to 15 March 2027, practice questions for English, Literature, Government, CRS/IRS, weekly mock and JAMB info.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="JET Art &amp; English | JAMB Study App">
+  <meta property="og:description" content="Building Scholars. Securing Admissions. Practice UTME Arts subjects with JET.">
+  <meta property="og:image" content="logo.png">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="site-top">
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <img src="logo.png" alt="JET Art &amp; English logo" class="logo" onerror="this.style.display='none'">
+      <span class="wordmark">JET</span>
+      <span class="brand-sub">Art &amp; English</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#practice" data-nav="practice">Practice</a>
+      <a href="#mock" data-nav="mock">Weekly Mock</a>
+      <a href="#progress" data-nav="progress">Progress</a>
+      <a href="#jamb" data-nav="jamb">JAMB Info</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+    </nav>
+  </header>
+</div>
+
+<main class="container">
+
+  <!-- HOME -->
+  <section id="view-home" class="view active">
+    <section class="hero">
+      <p class="eyebrow">JET (JAMB Excellence Tutorial) &middot; Arts</p>
+      <h1>Countdown to JAMB UTME</h1>
+      <p class="target">Monday, 15 March 2027</p>
+      <div class="countdown" id="jambCountdown" data-done="JAMB has started. Go and shine!">
+        <div class="unit"><span id="cd-days">--</span><small>days</small></div>
+        <div class="unit"><span id="cd-hours">--</span><small>hours</small></div>
+        <div class="unit"><span id="cd-minutes">--</span><small>minutes</small></div>
+        <div class="unit"><span id="cd-seconds">--</span><small>seconds</small></div>
+      </div>
+      <p class="hero-note">Confirm the exact date on official JAMB notices. Built for JET Art &amp; English students.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#practice">Start practising</a>
+        <a class="btn btn-ghost" href="#mock">Take the weekly mock</a>
+        <a class="btn btn-ghost" data-share href="#">Share on WhatsApp</a>
+      </div>
+      <p class="tagline">Building Scholars. Securing Admissions.</p>
+    </section>
+
+    <section class="section">
+      <h2>Your subjects</h2>
+      <div class="fourth-toggle" id="fourthToggle">
+        <span>Fourth subject:</span>
+        <button type="button" class="pill" data-fourth="CRS">CRS</button>
+        <button type="button" class="pill" data-fourth="IRS">IRS</button>
+      </div>
+      <div class="grid" id="subjectGrid"></div>
+    </section>
+
+    <section class="section">
+      <h2>Quote of the day</h2>
+      <div class="panel quote" id="quoteBox"></div>
+    </section>
+
+    <section class="section">
+      <h2>JAMB quick info</h2>
+      <div class="panel" id="jambQuick"></div>
+      <p class="more"><a class="btn btn-ghost" href="#jamb">Read full JAMB info</a></p>
+    </section>
+
+    <section class="section">
+      <h2>Contact &amp; join</h2>
+      <div class="panel" id="contactQuick"></div>
+      <p class="more"><a class="btn btn-ghost" href="#contact">All contacts</a></p>
+    </section>
+  </section>
+
+  <!-- PRACTICE -->
+  <section id="view-practice" class="view">
+    <h1 class="page-title">Practice</h1>
+    <p class="lead">Pick a subject, answer one question at a time, and read the explanation straight away.</p>
+    <div class="filters" id="practiceFilters"></div>
+    <div class="panel quiz" id="quizBox"></div>
+    <div class="card-actions" id="quizActions"></div>
+  </section>
+
+  <!-- MOCK -->
+  <section id="view-mock" class="view">
+    <h1 class="page-title">Weekly Mock</h1>
+    <p class="lead">20 questions across your four active subjects. 20 minutes. Explanations come at the end. Scores are saved on this phone.</p>
+    <div id="mockIntro" class="panel">
+      <p>Ready for a timed mock? You can retake it as many times as you like.</p>
+      <button type="button" class="btn" id="startMockBtn">Start the mock</button>
+    </div>
+    <div id="mockRun" class="panel quiz" hidden></div>
+    <div id="mockResult" class="panel" hidden></div>
+  </section>
+
+  <!-- PROGRESS -->
+  <section id="view-progress" class="view">
+    <h1 class="page-title">Your progress</h1>
+    <p class="lead">Everything here is saved on this phone only.</p>
+    <div id="progressSubjects"></div>
+    <section class="section">
+      <h2>Mock history</h2>
+      <div class="panel" id="mockHistory"></div>
+    </section>
+    <button type="button" class="btn btn-ghost" id="resetProgress">Clear my progress</button>
+  </section>
+
+  <!-- JAMB INFO -->
+  <section id="view-jamb" class="view">
+    <h1 class="page-title">JAMB info 2027</h1>
+    <p class="lead">Key information for UTME candidates. Always confirm on official JAMB channels.</p>
+    <div id="jambInfo"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="view-contact" class="view">
+    <h1 class="page-title">Contact &amp; study files</h1>
+    <p class="lead">Reach out for tutorials, guidance, or to add files to the study folder.</p>
+    <div id="contactList"></div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p class="tagline">JET Art &amp; English &middot; Building Scholars. Securing Admissions.</p>
+  <p><a class="share-link" data-share href="#">Share this app on WhatsApp</a></p>
+  <p>Coded by <a href="https://github.com/DevAdeh" target="_blank" rel="noopener">DevAdeh</a> &middot; <span data-year></span></p>
+  <p class="fine">An unofficial study tool for JET Art &amp; English students. JAMB dates and rules come from official JAMB notices — always confirm.</p>
+</footer>
+
+<script src="data/questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
