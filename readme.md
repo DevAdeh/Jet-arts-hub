@@ -2,6 +2,9 @@
 
 A static study app for JET Art & English students preparing for JAMB UTME 2027 (starting 15 March 2027). Built with HTML, CSS and vanilla JavaScript. No backend, no login.
 
+## Preview 
+![preview](./preview.png)
+
 ## What is inside
 - `index.html` — the app shell (Home, Practice, Weekly Mock, Progress, JAMB Info, Contact)
 - `style.css` — JET navy/gold theme
