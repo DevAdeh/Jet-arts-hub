@@ -30,7 +30,14 @@ a { color: var(--navy); }
 
 .site-header { display: flex; align-items: center; gap: 10px; padding: 10px 16px 4px; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: 8px; text-decoration: none; color: #fff; font-weight: 700; }
-.logo { height: 34px; width: 34px; border-radius: 8px; object-fit: contain; background: #fff; padding: 2px; }
+.logo {
+  height: 38px;
+  width: 38px;
+  border-radius: 8px;
+  object-fit: contain;
+  background: transparent;
+  padding: 0;
+}
 .wordmark { font-family: "Merriweather", Georgia, serif; font-size: 1.35rem; letter-spacing: 0.02em; color: #fff; border-bottom: 3px solid var(--gold); padding-bottom: 1px; }
 .brand-sub { color: var(--gold); font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; }
 

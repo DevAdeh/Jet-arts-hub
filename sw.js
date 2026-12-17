@@ -1,4 +1,4 @@
-const CACHE = "jet-art-english-v1";
+const CACHE = "jet-art-english-v2";
 const FILES = [
   "./",
   "./index.html",
@@ -7,6 +7,10 @@ const FILES = [
   "./data/questions.js",
   "./manifest.json",
   "./logo.png",
+  "./favicon.ico",
+  "./favicon.png",
+  "./apple-touch-icon.png",
+  "./og-image.png",
 ];
 
 self.addEventListener("install", (event) => {

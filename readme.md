@@ -42,10 +42,13 @@ jet-art-english/
 ├── app.js
 ├── manifest.json
 ├── sw.js
-├── README.md
-├── logo.png (drop your JET logo here)
+├── logo.png              ← your JET logo (square, 512×512 recommended)
+├── favicon.ico           ← 32×32 or 48×48
+├── favicon.png           ← 192×192
+├── apple-touch-icon.png  ← 180×180
+├── og-image.png          ← 1200×630
 └── data/
-└── questions.js
+    └── questions.js
 3. Deploy the folder to Vercel (same way as your LLB site).
 4. The JAMB countdown is set to **Monday, 15 March 2027**. When JAMB announces anything different, change `jambDate` in `app.js`.
 
